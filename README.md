@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Muhammad Shohag — Software Engineering Student" width="100%"></p>
 
 <p align="center">
+  <a href="https://muhammad-shohag-portfolio.vercel.app"><strong>Personal Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://www.rupshoili.com/">E-commerce website</a> &nbsp;·&nbsp;
   <a href="https://diufileshare.vercel.app">FileShare</a> &nbsp;·&nbsp;
   <a href="https://github.com/shohag251?tab=repositories">Repositories</a>
