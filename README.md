@@ -34,6 +34,10 @@ FileShare and Second Brain AI have private source repositories. NearPeo is a dev
 - [FileShare — public project case study](projects/fileshare.md): architecture, design trade-offs and limitations.
 - [NearPeo — technical documentation](https://github.com/shohag251/Near-Peo#readme): setup, architecture and security checklist.
 
+## Academic practice
+
+- [Operating systems lab: Banker's safety algorithm](labs/operating-systems/README.md) — AI-assisted Python example with unit tests; pending execution and personal review.
+
 ## Academic & research interests
 
 AI-assisted knowledge management · Human-centered software · Database systems · Operating systems · Software architecture
