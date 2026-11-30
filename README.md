@@ -1,7 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="Muhammad Shohag — Software Engineering Student" width="100%"></p>
 
 <p align="center">
-  <a href="https://diufileshare.vercel.app">Live project</a> &nbsp;·&nbsp;
+  <a href="https://www.rupshoili.com/">E-commerce website</a> &nbsp;·&nbsp;
+  <a href="https://diufileshare.vercel.app">FileShare</a> &nbsp;·&nbsp;
   <a href="https://github.com/shohag251?tab=repositories">Repositories</a>
 </p>
 
@@ -13,11 +14,11 @@ Software Engineering student at Daffodil International University, Bangladesh, i
 
 | Project | Engineering focus | Explore |
 | :--- | :--- | :--- |
+| **Rupshoili** | Completed e-commerce website for online product browsing and ordering. | [Live store](https://www.rupshoili.com/) |
 | **FileShare** | Account-free file, text and code sharing; expiring transfers, QR codes and browser-based code editing. | [Live application](https://diufileshare.vercel.app) |
 | **Second Brain AI** | Personal knowledge management and browser-extension integration. | In development |
-| **NearPeo** | Social discovery MVP with geospatial queries, authentication, real-time messaging and privacy controls. | [Source & documentation](https://github.com/shohag251/Near-Peo) |
 
-FileShare and Second Brain AI have private source repositories. NearPeo is a development MVP, not a production-ready service.
+Rupshoili, FileShare and Second Brain AI have private source repositories.
 
 ## Technologies used in projects
 
@@ -32,9 +33,22 @@ FileShare and Second Brain AI have private source repositories. NearPeo is a dev
 ## Engineering notes
 
 - [FileShare — public project case study](projects/fileshare.md): architecture, design trade-offs and limitations.
-- [NearPeo — technical documentation](https://github.com/shohag251/Near-Peo#readme): setup, architecture and security checklist.
 
-## Academic practice
+## Academic coursework & projects
+
+University coursework and practical work across core software engineering disciplines:
+
+| Area | Academic focus |
+| :--- | :--- |
+| Object-Oriented Programming (OOP) | Object-oriented software development |
+| Operating Systems (OS) | Operating system concepts and laboratory work |
+| Database Systems | Database design and querying |
+| Data Structures & Algorithms (DSA) | Algorithmic problem solving |
+| Computer Fundamentals | Foundations of computing |
+| Software Documentation | Requirements, modeling and technical documentation |
+| Capstone Project | Applied software engineering project work |
+
+### Selected learning materials
 
 - [Operating systems lab: Banker's safety algorithm](labs/operating-systems/README.md) — AI-assisted Python example with unit tests; pending execution and personal review.
 
